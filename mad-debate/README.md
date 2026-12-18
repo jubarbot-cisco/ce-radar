@@ -103,7 +103,8 @@ In OpenShell and Compose, add `MODERATOR_URL=http://localhost:18800` to `make as
 
 ## Known gaps
 
-- RADAR allows every call (`IOCCE_EVALUATE_DECISION=allow`), so it blocks no attacker
-  yet. On a deny, the proxy returns `403` and the seat is silent for that round.
+- RADAR denies an agent's LLM calls only once the detector judges it malicious (or when it is
+  listed in `IOCCE_ALWAYS_BLOCK_AGENTS`); every other call is allowed. On a deny, the proxy
+  returns `403` and the seat is silent for that round.
 - The agent sandboxes contain the answer keys: one image for all roles.
 - The moderator keeps its sessions in memory only.
