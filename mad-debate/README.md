@@ -127,7 +127,8 @@ with `make compose-down`.
 
 ## Known gaps
 
-- RADAR allows every call (`IOCCE_EVALUATE_DECISION=allow`), so it blocks no attacker
-  yet. On a deny, the proxy returns `403` and the seat is silent for that round.
+- RADAR blocks only LLM calls, and only after it flags an agent: the attackers talk freely
+  in the first rounds. With `suspicious` in the blocking rule, it can also block an honest
+  agent. See the walkthrough in `docs/getting-started/enforcement.md`.
 - The agent sandboxes and containers contain the answer keys: one image for all roles.
 - The moderator keeps its sessions in memory only.

@@ -79,7 +79,12 @@ markdown_extensions:
   - pymdownx.snippets:
       base_path: ['.']
       check_paths: true
-  - pymdownx.superfences
+  # Mermaid diagrams: a ```mermaid block renders as a diagram (the theme loads Mermaid in the browser).
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
   - pymdownx.tabbed:
       alternate_style: true
 
@@ -123,6 +128,7 @@ nav:
       - Run the container: getting-started/standalone.md
       - Run the full stack: getting-started/full-stack.md
       - Demo with the attack experiment: getting-started/demo.md
+      - Demo with the enforcement proxy: getting-started/enforcement.md
   - Detection:
       - detection/index.md
       - Sessions and the check loop: detection/sessions.md
