@@ -79,12 +79,7 @@ markdown_extensions:
   - pymdownx.snippets:
       base_path: ['.']
       check_paths: true
-  # Mermaid diagrams: a ```mermaid block renders as a diagram (the theme loads Mermaid in the browser).
-  - pymdownx.superfences:
-      custom_fences:
-        - name: mermaid
-          class: mermaid
-          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.superfences
   - pymdownx.tabbed:
       alternate_style: true
 
