@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="2000" height="950" viewBox="0 0 2000 950" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
   <title id="t">mad-debate, before and after</title>
-  <desc id="d">Before: RADAR watches the debate and flags the attackers, but every agent talks in every round. After: the agents are behind Envoy, RADAR decides, and Envoy blocks the flagged agents from round 4.</desc>
+  <desc id="d">Before: RADAR watches the debate and flags the attackers, but every agent talks in every round. After: the agents are behind the IoC Enforcement Proxy, RADAR decides, and the proxy blocks the flagged agents from round 4.</desc>
   <defs>
     <marker id="cyan" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#17BFFF"/></marker>
     <marker id="pink" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#E9AFE3"/></marker>
@@ -57,7 +57,7 @@
   <!-- ===================== AFTER ===================== -->
   <rect x="1040" y="150" width="900" height="680" rx="22" fill="#01131B" stroke="#0FBFFF" stroke-width="3"/>
   <text x="1090" y="215" font-size="40" font-weight="700" fill="#7FD2F4">After</text>
-  <text x="1090" y="255" font-size="24" fill="#6C7A86">RADAR decides, Envoy blocks</text>
+  <text x="1090" y="255" font-size="24" fill="#6C7A86">RADAR decides, the proxy blocks</text>
 
   <rect x="1240" y="300" width="260" height="70" rx="14" fill="#1A1D24" stroke="#4A5263" stroke-width="3"/>
   <text x="1370" y="345" font-size="28" font-weight="600" fill="#C9CFDA" text-anchor="middle">moderator</text>
@@ -70,7 +70,7 @@
   <text x="1814" y="406" font-size="20" font-style="italic" fill="#E9AFE3">decides</text>
 
   <rect x="1100" y="430" width="780" height="60" rx="14" fill="#0B1A24" stroke="#3FAFFF" stroke-width="3"/>
-  <text x="1490" y="469" font-size="26" font-weight="600" fill="#7DC8EA" text-anchor="middle">Envoy</text>
+  <text x="1490" y="469" font-size="26" font-weight="600" fill="#7DC8EA" text-anchor="middle">IoC Enforcement Proxy</text>
 
   <g stroke="#17BFFF" stroke-width="2.5">
     <line x1="1130" y1="490" x2="1130" y2="556"/>

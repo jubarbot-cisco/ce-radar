@@ -8,7 +8,7 @@ You can try the detector without installing anything, or run RADAR in one of two
 - [Run the full stack](full-stack.md) starts the Cognition Fabric platform, SCOPE and RADAR together with Docker Compose. Use it to see RADAR register with the fabric and score sessions from generated traffic.
 
 - [Demo with the attack experiment](demo.md) is the live counterpart of the interactive demo. It runs the test app `mad_attack_env` against the full stack, so you can watch RADAR judge debates that include colluding attackers.
-- [Demo with the enforcement proxy](enforcement.md) adds the response. It runs the debate test app `mad-debate/` behind Envoy, and RADAR blocks the agents it flags.
+- [Demo with the IoC Enforcement Proxy](enforcement.md) adds the response. It runs the debate test app `mad-debate/` behind the IoC Enforcement Proxy, and RADAR blocks the agents it flags.
 
 ## Prerequisites
 

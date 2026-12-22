@@ -123,7 +123,7 @@ nav:
       - Run the container: getting-started/standalone.md
       - Run the full stack: getting-started/full-stack.md
       - Demo with the attack experiment: getting-started/demo.md
-      - Demo with the enforcement proxy: getting-started/enforcement.md
+      - Demo with the IoC Enforcement Proxy: getting-started/enforcement.md
   - Detection:
       - detection/index.md
       - Sessions and the check loop: detection/sessions.md
